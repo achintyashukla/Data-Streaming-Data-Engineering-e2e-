@@ -16,7 +16,7 @@ randomuser.me API -> Airflow DAG (daily) -> Kafka topic `user_data`
 ```bash
 docker compose up -d        # starts Kafka, Schema Registry, Control Center
 ```
-Control Center is then available on the port set in `docker-compose.yaml`.
+Control Center is then available at http://localhost:9021.
 
 ## Status
 Work in progress. The Kafka stack is defined; the DAG is a first draft and does not run yet.
